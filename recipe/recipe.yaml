@@ -10,11 +10,11 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/grimp-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/g/grimp/grimp-${{ version }}.tar.gz
   sha256: f6e3052d9ce85af2d930ad5285d2ed5311ead2af1542add9f72e587ef679c25b
 
 build:
-  number: 1
+  number: 0
   script:
     - if: unix
       then:
